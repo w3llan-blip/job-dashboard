@@ -13,6 +13,29 @@
 #           Offre, Refusé, Pas pour moi, Expirée.
 # dossier = dossier CV/lettre dans les fichiers du projet (/mnt/project-files/).
 
+- id: entegra-strategy-market-intelligence
+  ajoutee: '2026-12-04'
+  source: Veille 04/12
+  entreprise: Entegra (groupe Sodexo)
+  poste: Internship Strategy & Market Intelligence (Global Scope)
+  lieu: Issy-les-Moulineaux
+  lien: https://fr.linkedin.com/jobs/view/internship-strategy-market-intelligence-global-scope-at-entegra-4495701974
+  pourquoi: "Global Strategy team : veille marché et concurrence, analyses M&A, présentations pour les comités exécutifs."
+  a_verifier: Début annoncé en mars 2027 (toi en avril).
+  debut: 2027-03
+  statut: Dossier prêt
+  dossier: candidatures/2026-12-04/01_Entegra_Strategy_Market_Intelligence/
+- id: ipsen-strategie-transformation
+  ajoutee: '2026-12-04'
+  source: Veille 04/12
+  entreprise: Ipsen
+  poste: Stagiaire Stratégie et Transformation
+  lieu: Paris
+  lien: https://fr.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-et-transformation-at-ipsen-4487987107
+  pourquoi: Équipe Strategy & Transformation d'un grand labo, projets stratégiques et plan long terme.
+  a_verifier: Finance, comptabilité et modélisation demandées ; date de début inconnue.
+  statut: Dossier prêt
+  dossier: candidatures/2026-12-04/02_Ipsen_Strategie_Transformation/
 - id: wavestone-nantes-gouvernance-ia-responsable
   ajoutee: '2026-11-28'
   source: Fil gouvernance IA 28/11
