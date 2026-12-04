@@ -1,33 +1,18 @@
-**13 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**8 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**VIE** (2)
+**Stage** (6)
 
-- **94** · [Chargé(e) de mission auprès du Délégué permanent du groupe Caisse des Dépôts à Bruxelles (H/F)](https://mon-vie-via.businessfrance.fr/offres/249112) — CAISSE DES DEPOTS ET CONSIGNATIONS — Bruxelles, Belgique — début 2027-04 — VIE
-- **80** · [Supply chain Analyst - All Genders (H/F)](https://mon-vie-via.businessfrance.fr/offres/249084) — BIOCODEX — Montreal -Qc, Canada — début 2027-04 — VIE
+- **90** · [Corporate Strategy Intern](https://de.linkedin.com/jobs/view/corporate-strategy-intern-at-amer-sports-4498146673) — Amer Sports — Garching, Bavaria, Germany — date de début ? — LinkedIn
+- **86** · [Summer Intern 2027 - GDE Digital Strategy & Transformation](https://ca.linkedin.com/jobs/view/summer-intern-2027-gde-digital-strategy-transformation-at-manulife-4497307968) — Manulife — Toronto, Ontario, Canada — date de début ? — LinkedIn
+- **83** · [Mandatory Internship: Business Strategy & Investor Relations (m/f/d)](https://de.linkedin.com/jobs/view/mandatory-internship-business-strategy-investor-relations-m-f-d-at-ecopals-4494859747) — ecopals — Berlin, Berlin, Germany — date de début ? — LinkedIn
+- **80** · [Stagiair strategie](https://nl.linkedin.com/jobs/view/stagiair-strategie-at-elemental-strategy-b-corp-4495595405) — Elemental Strategy | B Corp — Amsterdam-Zuidoost, North Holland, Netherlands — date de début ? — LinkedIn
+- **74** · [STAGE - Chief of Staff / Stagiaire Bras Droit CEO](https://fr.linkedin.com/jobs/view/stage-chief-of-staff-stagiaire-bras-droit-ceo-at-savana-4496225094) — SAVANA — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **60** · [Intern: Customer Analytics & Digital Demand Generation](https://ca.linkedin.com/jobs/view/intern-customer-analytics-digital-demand-generation-at-medtronic-4497238379) — Medtronic — Brampton, Ontario, Canada — date de début ? — LinkedIn
 
-**Stage** (7)
+**Autres contrats** (2)
 
-- **89** · [Stagiaire Stratégie et Transformation](https://fr.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-et-transformation-at-ipsen-4487987107) — Ipsen — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **88** · [Internship - Strategy & Market Intelligence (Global Scope)](https://fr.linkedin.com/jobs/view/internship-strategy-market-intelligence-global-scope-at-entegra-4495701974) — Entegra — Issy-les-Moulineaux, Île-de-France, France — début 2027-04 — LinkedIn
-- **86** · [Stagiaire à la direction Stratégie et Transformation (H/F/X)](https://fr.linkedin.com/jobs/view/stagiaire-%C3%A0-la-direction-strat%C3%A9gie-et-transformation-h-f-x-at-savencia-4497143243) — SAVENCIA — Viroflay, Île-de-France, France — date de début ? — LinkedIn
-- **83** · [Stage – Assistant(e) Chef de Projet Culturel & Stratégie](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-chef-de-projet-culturel-strat%C3%A9gie-at-museum-studio-4497313405) — Museum Studio — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **83** · [Business Development - Internship](https://fr.linkedin.com/jobs/view/business-development-internship-at-hylight-4498123022) — HyLight — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **80** · [Stage – Consultant en stratégie – Énergie](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-consultant-en-strat%C3%A9gie-%E2%80%93-%C3%A9nergie-at-afry-4496329631) — AFRY — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **74** · [Stagiaire – Analyste en Recherche Stratégique - H/F](https://fr.linkedin.com/jobs/view/stagiaire-%E2%80%93-analyste-en-recherche-strat%C3%A9gique-h-f-at-accenture-france-4497358316) — Accenture France — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **68** · [ATR - Specialist – Flight Operations Engineering](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Specialist---Flight-Operations-Engineering_JR10455807-2) — Airbus — Toulouse Area — date de début ? — Workday
+- **67** · [SAP Product Manager MRO (f/m/d)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Marseille-Area/SAP-Product-Manager-MRO--f-m-d-_JR10399988) — Airbus — Marseille Area — date de début ? — Workday
 
-**Graduate** (1)
-
-- **65** · [Insurance Graduate Program](https://fr.linkedin.com/jobs/view/insurance-graduate-program-at-alan-4498258789) — Alan — Paris, Île-de-France, France — date de début ? — LinkedIn
-
-**Autres contrats** (3)
-
-- **89** · [CDI - Responsable transformation & offres IA H/F](https://www.welcometothejungle.com/fr/companies/foule-access/jobs/cdi-responsable-transformation-offres-ia-h-f_marseille) — Ekstend Group — Marseille, France — date de début ? — WTTJ
-- **87** · [CDI - Responsable Transformation des Domaines « Industriel et Développement » H/F](https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdi-responsable-transformation-des-domaines-industriel-et-developpement-h-f_pierre-benite_HERMS_a9qgZzY) — Hermès — Pierre-Bénite, France — date de début ? — WTTJ
-- **87** · [Chargé(e) de développement informatique - Transformation Digitale F/H](https://www.welcometothejungle.com/fr/companies/orano/jobs/charge-de-developpement-informatique-transformation-digitale-f-h_cherbourg-en-cotentin) — Orano — Cherbourg-En-Cotentin, France — date de début ? — WTTJ
-
-
-**⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
-
-- Workday (large groups) — 0 offre
 
 Liste complète et filtres : ton dashboard (lien GitHub Pages dans le README).
