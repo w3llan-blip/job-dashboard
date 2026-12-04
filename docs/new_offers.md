@@ -1,43 +1,29 @@
-**27 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**13 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
 **VIE** (2)
 
-- **88** · [Chargé(e) de mission (scientifique) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249081) — MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES — Washington   -Dc-, Etats-Unis — début 2027-05 — VIE
-- **83** · [Chargé(e) de mission (politique) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249080) — MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES — Panama, Panama — début 2027-05 — VIE
+- **94** · [Chargé(e) de mission auprès du Délégué permanent du groupe Caisse des Dépôts à Bruxelles (H/F)](https://mon-vie-via.businessfrance.fr/offres/249112) — CAISSE DES DEPOTS ET CONSIGNATIONS — Bruxelles, Belgique — début 2027-04 — VIE
+- **80** · [Supply chain Analyst - All Genders (H/F)](https://mon-vie-via.businessfrance.fr/offres/249084) — BIOCODEX — Montreal -Qc, Canada — début 2027-04 — VIE
 
-**Stage** (18)
+**Stage** (7)
 
-- **99** · [Stage - Assistant Chef de projet Formation IA & Digital Learning H/F](https://www.welcometothejungle.com/fr/companies/groupe-credit-agricole/jobs/stage-assistant-chef-de-projet-formation-ia-digital-learning-h-f_paris) — Crédit Agricole — Paris, France — date de début ? — WTTJ
-- **98** · [Développement commercial et stratégie de conquête F/H](https://www.welcometothejungle.com/fr/companies/edf/jobs/developpement-commercial-et-strategie-de-conquete-f-h_lille) — EDF — Lille, France — date de début ? — WTTJ
-- **95** · [STAGE : Chargée/Chargé de mission - Coordination commerciale grands comptes internationaux F/H](https://www.welcometothejungle.com/fr/companies/edf/jobs/stage-chargee-charge-de-mission-coordination-commerciale-grands-comptes-internationaux-f-h_paris_EDF_2KgZ5qM) — EDF — Paris, France — date de début ? — WTTJ
-- **89** · [Chargé(e) de mission Simplification et amélioration de la relation usager](https://www.welcometothejungle.com/fr/companies/ministere-de-la-culture/jobs/charge-de-mission-simplification-et-amelioration-de-la-relation-usager_paris_MDLC_PWN66VW) — Ministère de la Culture — Paris, France — date de début ? — WTTJ
-- **89** · [Stage - Conseil en Stratégie, Transformation et IA H/F](https://fr.linkedin.com/jobs/view/stage-conseil-en-strat%C3%A9gie-transformation-et-ia-h-f-at-europ-assistance-4497299828) — Europ Assistance — St.-Denis, Île-de-France, France — date de début ? — LinkedIn
-- **86** · [Chargé de mission stagiaire auprès du chef de cabinet de la Présidence](https://www.welcometothejungle.com/fr/companies/ministere-de-la-culture/jobs/charge-de-mission-stagiaire-aupres-du-chef-de-cabinet-de-la-presidence_paris) — Ministère de la Culture — Paris, France — date de début ? — WTTJ
-- **86** · [Consultant.e Stratégie & Déploiement IA - Stage de fin d'étude](https://fr.linkedin.com/jobs/view/consultant-e-strat%C3%A9gie-d%C3%A9ploiement-ia-stage-de-fin-d-%C3%A9tude-at-saegus-4496604955) — Saegus — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **84** · [STAGE - Assistant Chef de Projet Le Monde D'Hermès (H/F)](https://www.welcometothejungle.com/fr/companies/hermes/jobs/stage-assistant-chef-de-projet-le-monde-d-hermes-h-f_paris_HERMS_1PY22w6) — Hermès — Paris, France — date de début ? — WTTJ
-- **80** · [Consultant(e) Stagiaire - Transformation des Systèmes d'Information - Finance - Supply Chain - IBM France - H/F](https://fr.linkedin.com/jobs/view/consultant-e-stagiaire-transformation-des-syst%C3%A8mes-d-information-finance-supply-chain-ibm-france-h-f-at-ibm-4493847630) — IBM — Bois-Colombes, Île-de-France, France — date de début ? — LinkedIn
-- **80** · [Stage 6 mois - BAC+3 | Chef de Projet Digital Process & AI Companion - Référencement Matières Premières & Parfums (F/H) - 1300€/ mois](https://fr.linkedin.com/jobs/view/stage-6-mois-bac%2B3-chef-de-projet-digital-process-ai-companion-r%C3%A9f%C3%A9rencement-mati%C3%A8res-premi%C3%A8res-parfums-f-h-1300%E2%82%AC-mois-at-l-or%C3%A9al-4496640383) — L'Oréal — Aulnay-sous-Bois, Île-de-France, France — date de début ? — LinkedIn
-- **80** · [Stage - Chef de projet IA générative - F/H](https://fr.linkedin.com/jobs/view/stage-chef-de-projet-ia-g%C3%A9n%C3%A9rative-f-h-at-groupe-adp-4495996763) — Groupe ADP — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **79** · [Stage Business Transformation H/F](https://fr.linkedin.com/jobs/view/stage-business-transformation-h-f-at-julhiet-sterwen-4496709190) — julhiet sterwen — Neuilly-sur-Seine, Île-de-France, France — date de début ? — LinkedIn
-- **72** · [AltaGas - 2027 Intern, Chief of Staff Office](https://ca.linkedin.com/jobs/view/altagas-2027-intern-chief-of-staff-office-at-altagas-ltd-4496943302) — AltaGas Ltd. — Calgary, Alberta, Canada — date de début ? — LinkedIn
-- **71** · [Stage - Business developer B2B (H/F)](https://fr.linkedin.com/jobs/view/stage-business-developer-b2b-h-f-at-feeling-sports-4496760136) — FEELING SPORTS — Lille, Hauts-de-France, France — date de début ? — LinkedIn
-- **71** · [Stage de pré-embauche Business Developer Tech B2B H/F](https://fr.linkedin.com/jobs/view/stage-de-pr%C3%A9-embauche-business-developer-tech-b2b-h-f-at-trimoji-4497614285) — Trimoji — Lyon, Auvergne-Rhône-Alpes, France — date de début ? — LinkedIn
-- **65** · [CS27 - BAC+5 - Stage Chargé de projet amélioration des flux robotisés (AGV/AMR) par la Data et l’IA (H/F)](https://fr.linkedin.com/jobs/view/cs27-bac%2B5-stage-charg%C3%A9-de-projet-am%C3%A9lioration-des-flux-robotis%C3%A9s-agv-amr-par-la-data-et-l%E2%80%99ia-h-f-at-renault-group-4496906288) — Renault Group — Guyancourt, Île-de-France, France — date de début ? — LinkedIn
-- **62** · [Stage : Consultant Scientifique en Innovation - Spé IT H/F](https://fr.linkedin.com/jobs/view/stage-consultant-scientifique-en-innovation-sp%C3%A9-it-h-f-at-abgi-france-4496916885) — ABGi France — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **55** · [Nuclear Digital Consulting Intern](https://ca.linkedin.com/jobs/view/nuclear-digital-consulting-intern-at-nuclear-promise-x-4442855426) — Nuclear Promise X — Ontario, Canada — date de début ? — LinkedIn
+- **89** · [Stagiaire Stratégie et Transformation](https://fr.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-et-transformation-at-ipsen-4487987107) — Ipsen — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **88** · [Internship - Strategy & Market Intelligence (Global Scope)](https://fr.linkedin.com/jobs/view/internship-strategy-market-intelligence-global-scope-at-entegra-4495701974) — Entegra — Issy-les-Moulineaux, Île-de-France, France — début 2027-04 — LinkedIn
+- **86** · [Stagiaire à la direction Stratégie et Transformation (H/F/X)](https://fr.linkedin.com/jobs/view/stagiaire-%C3%A0-la-direction-strat%C3%A9gie-et-transformation-h-f-x-at-savencia-4497143243) — SAVENCIA — Viroflay, Île-de-France, France — date de début ? — LinkedIn
+- **83** · [Stage – Assistant(e) Chef de Projet Culturel & Stratégie](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-chef-de-projet-culturel-strat%C3%A9gie-at-museum-studio-4497313405) — Museum Studio — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **83** · [Business Development - Internship](https://fr.linkedin.com/jobs/view/business-development-internship-at-hylight-4498123022) — HyLight — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **80** · [Stage – Consultant en stratégie – Énergie](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-consultant-en-strat%C3%A9gie-%E2%80%93-%C3%A9nergie-at-afry-4496329631) — AFRY — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **74** · [Stagiaire – Analyste en Recherche Stratégique - H/F](https://fr.linkedin.com/jobs/view/stagiaire-%E2%80%93-analyste-en-recherche-strat%C3%A9gique-h-f-at-accenture-france-4497358316) — Accenture France — Paris, Île-de-France, France — date de début ? — LinkedIn
 
 **Graduate** (1)
 
-- **60** · [The Global Graduate Program - Management](https://nl.linkedin.com/jobs/view/the-global-graduate-program-management-at-gkn-aerospace-4496937745) — GKN Aerospace — Papendrecht, South Holland, Netherlands — date de début ? — LinkedIn
+- **65** · [Insurance Graduate Program](https://fr.linkedin.com/jobs/view/insurance-graduate-program-at-alan-4498258789) — Alan — Paris, Île-de-France, France — date de début ? — LinkedIn
 
-**Autres contrats** (6)
+**Autres contrats** (3)
 
-- **97** · [Manager expérimenté AI & Data - Commerce Transformation - F/H](https://www.welcometothejungle.com/fr/companies/accenture-digital-1/jobs/manager-experimente-ai-data-commerce-transformation-f-h_paris) — Accenture France — Paris, France — date de début ? — WTTJ
-- **93** · [Chargé de mission Protection sociale complémentaire - stratégie d'action sociale H/F](https://www.welcometothejungle.com/fr/companies/ministere-de-la-culture/jobs/charge-de-mission-protection-sociale-complementaire-strategie-d-action-sociale-h-f_paris) — Ministère de la Culture — Paris, France — date de début ? — WTTJ
-- **83** · [Manager AI Transformation - Bureau de Lyon](https://fr.linkedin.com/jobs/view/manager-ai-transformation-bureau-de-lyon-at-sia-4496776709) — Sia — Lyon, Auvergne-Rhône-Alpes, France — date de début ? — LinkedIn
-- **83** · [Manager AI Transformation - Bureau de Marseille](https://fr.linkedin.com/jobs/view/manager-ai-transformation-bureau-de-marseille-at-sia-4496765436) — Sia — Marseille, Provence-Alpes-Côte d'Azur, France — date de début ? — LinkedIn
-- **70** · [Product Manager II - Real User Monitoring](https://careers.datadoghq.com/detail/8437666/?gh_jid=8437666) — Datadog — Paris, France — date de début ? — Greenhouse
-- **65** · [Territory Account Executive, Digital Native](https://boards.greenhouse.io/cloudflare/jobs/8419482?gh_jid=8419482) — Cloudflare — Hybrid — date de début ? — Greenhouse
+- **89** · [CDI - Responsable transformation & offres IA H/F](https://www.welcometothejungle.com/fr/companies/foule-access/jobs/cdi-responsable-transformation-offres-ia-h-f_marseille) — Ekstend Group — Marseille, France — date de début ? — WTTJ
+- **87** · [CDI - Responsable Transformation des Domaines « Industriel et Développement » H/F](https://www.welcometothejungle.com/fr/companies/hermes/jobs/cdi-responsable-transformation-des-domaines-industriel-et-developpement-h-f_pierre-benite_HERMS_a9qgZzY) — Hermès — Pierre-Bénite, France — date de début ? — WTTJ
+- **87** · [Chargé(e) de développement informatique - Transformation Digitale F/H](https://www.welcometothejungle.com/fr/companies/orano/jobs/charge-de-developpement-informatique-transformation-digitale-f-h_cherbourg-en-cotentin) — Orano — Cherbourg-En-Cotentin, France — date de début ? — WTTJ
 
 
 **⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
