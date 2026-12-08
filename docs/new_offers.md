@@ -1,35 +1,36 @@
-**25 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**20 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**Stage** (7)
+**VIE** (3)
 
-- **88** · [Stage fin d'études Chargé(e) de Grands Comptes - F/H - Paris - Janvier, mars ou avril 2027](https://www.welcometothejungle.com/fr/companies/ey/jobs/stage-fin-d-etudes-charge-de-grands-comptes-f-h-paris-janvier-mars-ou-avril-2027_paris) — EY — Paris, France — début 2027-04 — WTTJ
-- **87** · [Stagiaire, Stratégie d’affaires et activation/ Analyst, Business Strategy & Enablement- Hiver 2027](https://ca.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-d%E2%80%99affaires-et-activation-analyst-business-strategy-enablement-hiver-2027-at-mckesson-4498513908) — McKesson — Montreal, Quebec, Canada — date de début ? — LinkedIn
-- **83** · [Stagiaire Transformation IA (H/F)](https://fr.linkedin.com/jobs/view/stagiaire-transformation-ia-h-f-at-groupe-seb-4499262187) — Groupe SEB — Écully, Auvergne-Rhône-Alpes, France — date de début ? — LinkedIn
-- **77** · [Internship - AI Project Management Officer (AI PMO)](https://fr.linkedin.com/jobs/view/internship-ai-project-management-officer-ai-pmo-at-cintoo-4494842224) — Cintoo — Biot, Provence-Alpes-Côte d'Azur, France — date de début ? — LinkedIn
-- **74** · [Stagiaire Chargé de mission – Gouvernance des données H/F](https://fr.linkedin.com/jobs/view/stagiaire-charg%C3%A9-de-mission-%E2%80%93-gouvernance-des-donn%C3%A9es-h-f-at-agence-du-num%C3%A9rique-en-sant%C3%A9-4494877257) — Agence du numérique en santé — Greater Paris Metropolitan Region — date de début ? — LinkedIn
-- **66** · [Service-conseils en management (GMA) – Consultant(e) stagiaire, mai 2027](https://ca.linkedin.com/jobs/view/service-conseils-en-management-gma-%E2%80%93-consultant-e-stagiaire-mai-2027-at-kpmg-canada-4498516472) — KPMG Canada — Montreal, Quebec, Canada — début 2027-05 — LinkedIn
-- **55** · [Stagiaire - Assistant chargé de projet en développement immobilier](https://ca.linkedin.com/jobs/view/stagiaire-assistant-charg%C3%A9-de-projet-en-d%C3%A9veloppement-immobilier-at-medifice-4496726607) — Medifice — Boisbriand, Quebec, Canada — date de début ? — LinkedIn
+- **92** · [Transformation One Maghreb HR PM (H/F)](https://mon-vie-via.businessfrance.fr/offres/249255) — L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE — Casablanca, Maroc — début 2027-04 — VIE
+- **83** · [Product Manager (H/F)](https://mon-vie-via.businessfrance.fr/offres/249003) — CARLO GAVAZZI SARL — Singapour, Singapour — début 2027-04 — VIE
+- **81** · [Supply Chain Analyst - All genders - V.I.E Program](https://www.welcometothejungle.com/fr/companies/biocodex/jobs/supply-chain-analyst-all-genders-v-i-e-program_montreal) — BIOCODEX — Montréal, Canada — début 2027-04 — WTTJ
 
-**Autres contrats** (18)
+**Stage** (9)
 
-- **96** · [Consultant manager – Transformation Finance / Comptabilité (Assurance) - F/H](https://www.welcometothejungle.com/fr/companies/bdo-france-corporate-finance/jobs/consultant-manager-transformation-finance-comptabilite-assurance-f-h_paris_BF_Z64JQQb) — BDO France — Paris, France — date de début ? — WTTJ
-- **96** · [Consultant manager – Transformation Finance / Comptabilité (Banque) - F/H](https://www.welcometothejungle.com/fr/companies/bdo-france-corporate-finance/jobs/consultant-manager-transformation-finance-comptabilite-banque-f-h_paris_BF_k369xVg) — BDO France — Paris, France — date de début ? — WTTJ
-- **89** · [Directeur·trice stratégie, transformation et déploiement IA](https://fr.linkedin.com/jobs/view/directeur%C2%B7trice-strat%C3%A9gie-transformation-et-d%C3%A9ploiement-ia-at-saegus-4498479833) — Saegus — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **88** · [Chief of Staff M/F/Mx](https://fr.linkedin.com/jobs/view/chief-of-staff-m-f-mx-at-trustpair-4497100616) — Trustpair — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **87** · [Opérateur de production 2ème transformation H/F](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/operateur-de-production-2eme-transformation-h-f_la-guerche-de-bretagne) — Groupement Mousquetaires — La Guerche-De-Bretagne, France — date de début ? — WTTJ
-- **87** · [OPERATEUR 1ERE TRANSFORMATION](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/operateur-1ere-transformation_tremorel) — Groupement Mousquetaires — Trémorel, France — date de début ? — WTTJ
-- **87** · [OPERATEUR 2ème TRANSFORMATION - SERVICE ATTRIBUTIONS EXPEDITIONS - H/F](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/operateur-2eme-transformation-service-attributions-expeditions-h-f_tremorel) — Groupement Mousquetaires — Trémorel, France — date de début ? — WTTJ
-- **87** · [OPERATEUR 2EME TRANSFORMATION H/F - Conditionnement](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/operateur-2eme-transformation-h-f-conditionnement_vitre) — Groupement Mousquetaires — Vitré, France — date de début ? — WTTJ
-- **86** · [Consultant(e) junior en Transformation des Organisations – Secteur de l'habitat – SCET HTC – Lyon – CDI](https://www.welcometothejungle.com/fr/companies/scet/jobs/consultant-junior-en-transformation-des-organisations-secteur-de-l-habitat-scet-htc-lyon-cdi_lyon) — Groupe SCET HTC — Lyon, France — date de début ? — WTTJ
-- **86** · [Chief of Staff](https://fr.linkedin.com/jobs/view/chief-of-staff-at-convelio-4499260223) — Convelio — Le Bourget, Île-de-France, France — date de début ? — LinkedIn
-- **80** · [Délégué général à la transformation numérique (F/H)](https://fr.linkedin.com/jobs/view/d%C3%A9l%C3%A9gu%C3%A9-g%C3%A9n%C3%A9ral-%C3%A0-la-transformation-num%C3%A9rique-f-h-at-conservatoire-national-des-arts-et-m%C3%A9tiers-cnam-4497527726) — Conservatoire national des arts et métiers - Cnam — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **80** · [Chief of Staff F/H](https://fr.linkedin.com/jobs/view/chief-of-staff-f-h-at-walter-learning-4497889587) — Walter Learning — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **75** · [CDI - Chief of staff - H/F](https://fr.linkedin.com/jobs/view/cdi-chief-of-staff-h-f-at-mediaperformances-4495975580) — Mediaperformances — Courbevoie, Île-de-France, France — date de début ? — LinkedIn
-- **74** · [Chief of Staff - BeReal](https://fr.linkedin.com/jobs/view/chief-of-staff-bereal-at-bereal-4497671660) — BeReal. — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **74** · [Chief of Staff](https://fr.linkedin.com/jobs/view/chief-of-staff-at-mailpool-4497831072) — Mailpool — Greater Paris Metropolitan Region — date de début ? — LinkedIn
-- **74** · [Chief of Staff auprès du DG](https://fr.linkedin.com/jobs/view/chief-of-staff-aupr%C3%A8s-du-dg-at-coudac-4497340541) — Coudac — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **74** · [Chief of Staff](https://fr.linkedin.com/jobs/view/chief-of-staff-at-remanence-4499282355) — Remanence — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **54** · [Solution Operations Manager, Scaling Capacity](https://fr.linkedin.com/jobs/view/solution-operations-manager-scaling-capacity-at-mistral-4498254682) — Mistral — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **84** · [Stage - Assistant Chef de Projet digital H/F/X - Yves Rocher](https://www.welcometothejungle.com/fr/companies/groupe-rocher/jobs/stage-assistant-chef-de-projet-digital-h-f-x-yves-rocher_issy-les-moulineaux_GR_1zl2xeM) — Groupe Rocher — Issy-Les-Moulineaux, France — date de début ? — WTTJ
+- **81** · [Strategy Intern (f/m/d)](https://de.linkedin.com/jobs/view/strategy-intern-f-m-d-at-upvest-4488938948) — Upvest — Berlin, Berlin, Germany — date de début ? — LinkedIn
+- **80** · [Chargé(e) de mission Stratégie et M&A (H/F) - Stage](https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-mission-strat%C3%A9gie-et-m-a-h-f-stage-at-abeille-assurances-4499261265) — Abeille Assurances — Bois-Colombes, Île-de-France, France — date de début ? — LinkedIn
+- **77** · [CS27- Stage – BAC+5 – Consultant en stratégie et management - H/F](https://fr.linkedin.com/jobs/view/cs27-stage-%E2%80%93-bac%2B5-%E2%80%93-consultant-en-strat%C3%A9gie-et-management-h-f-at-renault-group-4499856369) — Renault Group — Boulogne-Billancourt, Île-de-France, France — date de début ? — LinkedIn
+- **76** · [INTERNATIONAL BUSINESS DEVELOPMENT INTERN](https://fr.linkedin.com/jobs/view/international-business-development-intern-at-edenred-4498485411) — Edenred — Issy-les-Moulineaux, Île-de-France, France — date de début ? — LinkedIn
+- **74** · [Stage - Business Developer - Immobilier professionnel](https://fr.linkedin.com/jobs/view/stage-business-developer-immobilier-professionnel-at-balthazar-s%C3%A9lection-4499825880) — Balthazar Sélection — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **71** · [STAGE - CHARGE DE PROJET SOLUTION PREVENTION FRAUDE - F/H](https://www.welcometothejungle.com/fr/companies/generali-fr/jobs/stage-charge-de-projet-solution-prevention-fraude-f-h_saint-denis_GF_rd77wgm) — Generali France — Saint-Denis, France — date de début ? — WTTJ
+- **71** · [Stage - Chargé de projet digital RH H/F](https://www.welcometothejungle.com/fr/companies/burger-king-1/jobs/stage-charge-de-projet-digital-rh-h-f_clichy_BKF_1gkkyaM) — Burger King France — Clichy, France — date de début ? — WTTJ
+- **62** · [Deep Tech & Innovation Consulting Intern](https://fr.linkedin.com/jobs/view/deep-tech-innovation-consulting-intern-at-hello-tomorrow-4498669805) — Hello Tomorrow — Paris, Île-de-France, France — date de début ? — LinkedIn
+
+**Graduate** (1)
+
+- **87** · [Graduate Programme Tech – CIB ITO&Functions, Business Analyst, F/H](https://www.welcometothejungle.com/fr/companies/bnp-paribas/jobs/graduate-programme-tech-cib-ito-functions-business-analyst-f-h_paris) — BNP Paribas — Paris, France — date de début ? — WTTJ
+
+**Autres contrats** (7)
+
+- **96** · [Directeur – Transformation Finance / Comptabilité (Banque) - F/H](https://www.welcometothejungle.com/fr/companies/bdo-france-corporate-finance/jobs/directeur-transformation-finance-comptabilite-banque-f-h_paris_BF_NMMP2jZ) — BDO France — Paris, France — date de début ? — WTTJ
+- **96** · [Directeur – Transformation Finance / Comptabilité (Assurance) - F/H](https://www.welcometothejungle.com/fr/companies/bdo-france-corporate-finance/jobs/directeur-transformation-finance-comptabilite-assurance-f-h_paris_BF_ApQ6G0o) — BDO France — Paris, France — date de début ? — WTTJ
+- **91** · [Strategic Account Executive, Financial Services](https://databricks.com/company/careers/open-positions/job?gh_jid=8975994002) — Databricks — Amsterdam, Netherlands — date de début ? — Greenhouse
+- **89** · [CDI - Responsable PMO et Projets de Transformation H/F - Paris](https://www.welcometothejungle.com/fr/companies/sodexo-pass-france/jobs/cdi-responsable-pmo-et-projets-de-transformation-h-f-paris_paris) — Pluxee France — Paris, France — date de début ? — WTTJ
+- **79** · [Consultant IA / Product Owner GenAI - Toulouse](https://www.welcometothejungle.com/fr/companies/exalt/jobs/product-owner-product-manager-ai-genai-agentic-toulouse_toulouse) — eXalt — Toulouse, France — date de début ? — WTTJ
+- **78** · [Strategic Enterprise Account Executive](https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002) — Databricks — Remote - Ohio — date de début ? — Greenhouse
+- **65** · [Account Executive - Digital Natives and Startups, Belgium & Luxembourg](https://boards.greenhouse.io/cloudflare/jobs/8419243?gh_jid=8419243) — Cloudflare — Hybrid — date de début ? — Greenhouse
 
 
 **⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
