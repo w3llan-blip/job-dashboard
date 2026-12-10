@@ -1,30 +1,34 @@
-**17 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**14 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**VIE** (2)
+**VIE** (4)
 
-- **85** · [VIE 2027-Australia-PROJECT MANAGER - EXTERNAL AFFAIRS, AUSTRALIA & THE PACIFIC(ALL GENDER) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249365) — AIRBUS — Sydney, Australie — début 2027-04 — VIE
-- **74** · [VIE 2027-Spain-Digital Finance & Project Management solutions-H/F](https://ag.wd3.myworkdayjobs.com/Airbus/job/Sevilla-Area/VIE-2027-Spain-Digital-Finance---Project-Management-solutions-H-F_JR10454223) — Airbus — Sevilla Area — date de début ? — Workday
+- **100** · [Business developer Allemagne (H/F)](https://mon-vie-via.businessfrance.fr/offres/249410) — SYNAPSUN — Munich, Allemagne — début 2027-05 — VIE
+- **97** · [Business developer Italie (H/F)](https://mon-vie-via.businessfrance.fr/offres/249409) — SYNAPSUN — Milan, Italie — début 2027-05 — VIE
+- **88** · [Chargé(e) de mission (asile) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249405) — MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES — Le Caire, Egypte — début 2027-05 — VIE
+- **81** · [VIE 2027-Spain-Digital Finance & Project Management solutions-H/F (H/F)](https://mon-vie-via.businessfrance.fr/offres/249377) — AIRBUS — Seville, Espagne — début 2027-04 — VIE
 
-**Stage** (9)
+**Stage** (2)
 
-- **87** · [Strategy & Operations Intern](https://ca.linkedin.com/jobs/view/strategy-operations-intern-at-jewish-community-foundation-of-montreal-4499014510) — Jewish Community Foundation of Montreal — Montreal, Quebec, Canada — date de début ? — LinkedIn
-- **87** · [Stage de fin d'études – Conduite du changement [H/F/D] - Paris](https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-%E2%80%93-conduite-du-changement-h-f-d-paris-at-infosys-4495718282) — Infosys — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **78** · [Chargé de Mission Relations Internationales (H/F)](https://www.welcometothejungle.com/fr/companies/efrei/jobs/charge-de-mission-relations-internationales-h-f_villejuif_EFREI_w71Nq5x) — Efrei — Villejuif, France — date de début ? — WTTJ
-- **77** · [QC - Intern Strategy & Economy | 2027](https://ca.linkedin.com/jobs/view/qc-intern-strategy-economy-2027-at-kpmg-canada-4499449090) — KPMG Canada — Montreal, Quebec, Canada — date de début ? — LinkedIn
-- **77** · [Stagiaire Tech - Transformation SI / BearingPoint](https://fr.linkedin.com/jobs/view/stagiaire-tech-transformation-si-bearingpoint-at-noam-by-bearingpoint-4498321098) — NOAM By BearingPoint — Courbevoie, Île-de-France, France — date de début ? — LinkedIn
-- **69** · [STAGE - Assistant Chef de Projets Supply Chain (H/F)](https://www.welcometothejungle.com/fr/companies/hermes/jobs/stage-assistant-chef-de-projets-supply-chain-h-f_fontenay-sous-bois_HERMS_VLzPxpQ) — Hermès — Fontenay-Sous-Bois, France — date de début ? — WTTJ
-- **67** · [STAGE 2027 - Gestion de projet innovation digitale pour l'industrie (all gender)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/STAGE-2027---Gestion-de-projet-innovation-digitale-pour-l-industrie--all-gender-_JR10441958) — Airbus — Toulouse Area — date de début ? — Workday
-- **59** · [Stage – Business Process analyst F/H](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-business-process-analyst-f-h-at-vinci-airports-4500095699) — VINCI Airports — Nanterre, Île-de-France, France — date de début ? — LinkedIn
-- **59** · [Stage – Business Process analyst F/H](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-business-process-analyst-f-h-at-vinci-4500260331) — VINCI — Nanterre, Île-de-France, France — date de début ? — LinkedIn
+- **89** · [Stage – Bac+4/+5 RH – Chargé(e) de mission RH (gestion des emplois et compétences) F/H](https://www.welcometothejungle.com/fr/companies/edf/jobs/stage-bac-4-5-rh-charge-de-mission-rh-gestion-des-emplois-et-competences-f-h_braud-et-saint-louis) — EDF — Braud-Et-Saint-Louis, France — date de début ? — WTTJ
+- **83** · [Consultant.e transformation H/F](https://www.welcometothejungle.com/fr/companies/arkea-banque-entreprises-et-institutionnels/jobs/consultant-e-transformation-h-f_saint-gregoire) — Arkéa Banque Entreprises et Institutionnels — Saint-Grégoire, France — date de début ? — WTTJ
 
-**Autres contrats** (6)
+**Graduate** (3)
 
-- **91** · [Business Development Representative (Hebrew-speaking)](https://databricks.com/company/careers/open-positions/job?gh_jid=8974807002) — Databricks — Paris, France — date de début ? — Greenhouse
-- **91** · [Business Development Representative (Spanish-speaking)](https://databricks.com/company/careers/open-positions/job?gh_jid=8974811002) — Databricks — Paris, France — date de début ? — Greenhouse
-- **77** · [Business Development Representative - Greek or Romanian Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462429?gh_jid=8462429) — Cloudflare — Hybrid — date de début ? — Greenhouse
-- **77** · [Business Development Representative - Polish Speaking](https://boards.greenhouse.io/cloudflare/jobs/8456718?gh_jid=8456718) — Cloudflare — Hybrid — date de début ? — Greenhouse
-- **77** · [Business Development Representative - Ukrainian Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205) — Cloudflare — Hybrid — date de début ? — Greenhouse
-- **66** · [Process & Continuous Improvement Partner](https://job-boards.greenhouse.io/monzo/jobs/8468465) — Monzo — Remote (UK) — date de début ? — Greenhouse
+- **57** · [Audiology Graduate // Demant Graduate Programme](https://dk.linkedin.com/jobs/view/audiology-graduate-demant-graduate-programme-at-demant-4499019645) — Demant — Copenhagen Municipality, Capital Region of Denmark, Denmark — date de début ? — LinkedIn
+- **57** · [Diagnostics Graduate // Demant Graduate Programme](https://dk.linkedin.com/jobs/view/diagnostics-graduate-demant-graduate-programme-at-demant-4499033144) — Demant — Copenhagen Municipality, Capital Region of Denmark, Denmark — date de début ? — LinkedIn
+- **54** · [Graduate Specialist Program (Trainee) – Technischer Vertrieb mit Schwerpunkt Connected Hydraulics](https://de.linkedin.com/jobs/view/graduate-specialist-program-trainee-%E2%80%93-technischer-vertrieb-mit-schwerpunkt-connected-hydraulics-at-bosch-4499720430) — Bosch — Lohr, Bavaria, Germany — date de début ? — LinkedIn
 
+**Autres contrats** (5)
+
+- **87** · [Opérateur 2ème Transformation F/H](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/operateur-2eme-transformation-f-h_briec_GM_eZkJqeK) — Groupement Mousquetaires — Briec, France — date de début ? — WTTJ
+- **77** · [Business Development Representative - Hebrew Speaking](https://boards.greenhouse.io/cloudflare/jobs/8462204?gh_jid=8462204) — Cloudflare — Hybrid — date de début ? — Greenhouse
+- **77** · [Business Development Representative - Swedish Speaking](https://boards.greenhouse.io/cloudflare/jobs/8467602?gh_jid=8467602) — Cloudflare — Hybrid — date de début ? — Greenhouse
+- **60** · [Abbott Ireland Operations Professional Development Programme (OPDP) - Ireland](https://ie.linkedin.com/jobs/view/abbott-ireland-operations-professional-development-programme-opdp-ireland-at-abbott-4500883042) — Abbott — Sligo, County Sligo, Ireland — date de début ? — LinkedIn
+- **60** · [Coordinateur des Opérations Direction (H/F)](https://fr.linkedin.com/jobs/view/coordinateur-des-op%C3%A9rations-direction-h-f-at-otis-elevator-co-4498602016) — Otis Elevator Co. — Nanterre, Île-de-France, France — date de début ? — LinkedIn
+
+
+**⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
+
+- Workday (large groups) — 0 offre
 
 Liste complète et filtres : ton dashboard (lien GitHub Pages dans le README).
