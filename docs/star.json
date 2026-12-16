@@ -1,5 +1,37 @@
 [
 {
+"id": "suez-conseil-interne-transformation",
+"a": "2026-12-16",
+"src": "Veille 16/12",
+"c": "SUEZ",
+"t": "Stage de fin d'études, Consultant en Management, Transformation & Performance",
+"l": "Puteaux (La Défense)",
+"u": "https://www.welcometothejungle.com/fr/companies/suez/jobs/stage-de-fin-d-etudes-consultant-en-management-transformation-performance-f-h_puteaux",
+"why": "Cabinet de conseil interne (20 consultants), organisation, processus, feuilles de route et conduite du changement pour tout le Groupe.",
+"chk": "Date de début non indiquée.",
+"st0": "Dossier prêt",
+"dos": "candidatures/2026-12-16/01_SUEZ_Conseil_Interne_Transformation/",
+"dl": "",
+"deb": "",
+"did": "wttj:SUEZ_VxW27Ze"
+},
+{
+"id": "plesio-strategie-transformation-groupe",
+"a": "2026-12-16",
+"src": "Veille 16/12",
+"c": "Plesio (ex-groupe Casino)",
+"t": "Chargé de mission stratégie et transformation Groupe (stage)",
+"l": "Courbevoie (La Défense)",
+"u": "https://fr.linkedin.com/jobs/view/charg%C3%A9-mission-%C3%A0-la-direction-de-la-strat%C3%A9gie-et-transformation-en-stage-f-h-at-plesio-4500117660",
+"why": "Direction de la stratégie rattachée à la DG, suivi du plan Renouveau, groupes de travail transverses.",
+"chk": "Profil finance/audit demandé, modélisation financière ; groupe en restructuration ; date de début inconnue.",
+"st0": "Dossier prêt",
+"dos": "candidatures/2026-12-16/02_Plesio_Strategie_Transformation/",
+"dl": "",
+"deb": "",
+"did": "li:4500117660"
+},
+{
 "id": "entegra-strategy-market-intelligence",
 "a": "2026-12-04",
 "src": "Veille 04/12",
@@ -765,6 +797,6 @@
 "dos": "ey-fabernovel/",
 "dl": "",
 "deb": "",
-"did": "wttj:EY_A4bA7V7"
+"did": ""
 }
 ]
