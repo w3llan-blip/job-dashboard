@@ -1,37 +1,35 @@
-**16 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**19 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**Stage** (8)
+**VIE** (4)
 
-- **89** · [Stage - Chargé(e) de mission - Pôle Lecture, action territoriale et internationale](https://www.welcometothejungle.com/fr/companies/ministere-de-la-culture/jobs/stage-charge-de-mission-pole-lecture-action-territoriale-et-internationale_paris) — Ministère de la Culture — Paris, France — date de début ? — WTTJ
-- **89** · [Stagiaire Consultant / PMO – Stratégie et Transformation H/F](https://fr.linkedin.com/jobs/view/stagiaire-consultant-pmo-%E2%80%93-strat%C3%A9gie-et-transformation-h-f-at-aon-4493243151) — Aon — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **86** · [Consultant.e stagiaire - Transformation digitale du secteur financier - IBM France - H/F](https://fr.linkedin.com/jobs/view/consultant-e-stagiaire-transformation-digitale-du-secteur-financier-ibm-france-h-f-at-ibm-4501623500) — IBM — Bois-Colombes, Île-de-France, France — date de début ? — LinkedIn
-- **86** · [Stage – Chargé de mission Intelligence Artificielle & Transformation H/F](https://fr.linkedin.com/jobs/view/stage-%E2%80%93-charg%C3%A9-de-mission-intelligence-artificielle-transformation-h-f-at-cr%C3%A9dit-agricole-loire-haute-loire-4500398998) — Crédit Agricole Loire Haute-Loire — Saint-Étienne, Auvergne-Rhône-Alpes, France — date de début ? — LinkedIn
-- **83** · [Chargé de mission Data Quality & Gestion de projet F/H](https://www.welcometothejungle.com/fr/companies/la-banque-postale/jobs/charge-de-mission-data-quality-gestion-de-projet-f-h_issy-les-moulineaux) — La Banque Postale — Issy-Les-Moulineaux, France — date de début ? — WTTJ
-- **82** · [Stagiaire, Stratégie et gouvernance numérique (dès mai 2027)- FR](https://ca.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-et-gouvernance-num%C3%A9rique-d%C3%A8s-mai-2027-fr-at-la-caisse-caisse-de-d%C3%A9p%C3%B4t-et-placement-du-qu%C3%A9bec-4502170402) — La Caisse (Caisse de dépôt et placement du Québec) — Montreal, Quebec, Canada — début 2027-05 — LinkedIn
-- **77** · [Stage - Chargé Amélioration Continue et Transformation des Processus (F/H)](https://fr.linkedin.com/jobs/view/stage-charg%C3%A9-am%C3%A9lioration-continue-et-transformation-des-processus-f-h-at-orange-4501174872) — Orange — Issy-les-Moulineaux, Île-de-France, France — date de début ? — LinkedIn
-- **60** · [Chargé de projet Junior F/H - STAGE](https://fr.linkedin.com/jobs/view/charg%C3%A9-de-projet-junior-f-h-stage-at-groupe-cov%C3%A9a-4501999701) — Groupe Covéa — Chauray, Nouvelle-Aquitaine, France — date de début ? — LinkedIn
+- **100** · [VIE - Finance Transformation Specialist (ALL GENDER) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249802) — AIRBUS — New Delhi, Inde — début 2027-04 — VIE
+- **94** · [Sales & Business Development – USA (H/F)](https://mon-vie-via.businessfrance.fr/offres/249844) — OOOVATION — Atlanta       -Ga-, Etats-Unis — début 2027-04 — VIE
+- **88** · [Chargé(e) de mission (scientifique et universitaire) (H/F)](https://mon-vie-via.businessfrance.fr/offres/249373) — MINISTERE DE L'EUROPE ET DES AFFAIRES ETRANGERES — Montevideo, Uruguay — début 2027-04 — VIE
+- **74** · [EDENSTEP - Edenred's Graduate Program (V.I.E Contract)](https://www.welcometothejungle.com/fr/companies/edenred-holding/jobs/edenstep-edenred-s-graduate-program-v-i-e-contract_issy-les-moulineaux) — Edenred — Issy-Les-Moulineaux, France — date de début ? — WTTJ
 
-**Graduate** (2)
+**Stage** (7)
 
-- **64** · [IO Business Graduate](https://dk.linkedin.com/jobs/view/io-business-graduate-at-novo-nordisk-4501150598) — Novo Nordisk — Copenhagen, Capital Region of Denmark, Denmark — date de début ? — LinkedIn
-- **62** · [Gestalte deine Zukunft im Siemens Graduate Program Deutschland für Digital Industries Automation, Software-defined Automation, Product Portfolio Management (w/m/d)](https://de.linkedin.com/jobs/view/gestalte-deine-zukunft-im-siemens-graduate-program-deutschland-f%C3%BCr-digital-industries-automation-software-defined-automation-product-portfolio-management-w-m-d-at-siemens-4492810592) — Siemens — Erlangen, Bavaria, Germany — date de début ? — LinkedIn
+- **91** · [Chef.fe de projets junior Innovation RH & Transformation managériale F/H](https://www.welcometothejungle.com/fr/companies/orano/jobs/charge-de-projet-formation-f-h_chatillon) — Orano — Châtillon, France — date de début ? — WTTJ
+- **84** · [Stagiaire Chargé(e) de mission Biodiversité et Gestion écologique des espaces naturels F/H](https://www.welcometothejungle.com/fr/companies/edf/jobs/stagiaire-charge-de-mission-biodiversite-et-gestion-ecologique-des-espaces-naturels-f-h_golfech) — EDF — Golfech, France — date de début ? — WTTJ
+- **84** · [Wealth Management - Strategy & Projects Internship/Co-op - Summer 2027](https://ca.linkedin.com/jobs/view/wealth-management-strategy-projects-internship-co-op-summer-2027-at-scotiabank-4500964949) — Scotiabank — Toronto, Ontario, Canada — début 2027-05 — LinkedIn
+- **75** · [Stage – Gestion des flux amont – Supply Chain - F/H](https://www.welcometothejungle.com/fr/companies/schneider-electric/jobs/stage-gestion-des-flux-amont-supply-chain-f-h_fontanil-cornillon_SE_XqbKZPp) — Schneider Electric — Fontanil-Cornillon, France — début 2027-04 — WTTJ
+- **74** · [Intern Strategy - Indigenous](https://ca.linkedin.com/jobs/view/intern-strategy-indigenous-at-cn-4502444734) — CN — Quebec, Canada — date de début ? — LinkedIn
+- **73** · [Stage Stratégie - Autochtone](https://ca.linkedin.com/jobs/view/stage-strat%C3%A9gie-autochtone-at-cn-4503735642) — CN — Quebec, Canada — date de début ? — LinkedIn
+- **56** · [Field Operations Excellence Intern Industrial Services | Summer 2027](https://ca.linkedin.com/jobs/view/field-operations-excellence-intern-industrial-services-summer-2027-at-clean-harbors-4495203242) — Clean Harbors — Sarnia, Ontario, Canada — date de début ? — LinkedIn
 
-**Autres contrats** (6)
+**Graduate** (1)
 
-- **90** · [Consultant(e) Expérimenté(e) en Transformation Digitale et Innovation en Santé F/H (Paris)](https://fr.linkedin.com/jobs/view/consultant-e-exp%C3%A9riment%C3%A9-e-en-transformation-digitale-et-innovation-en-sant%C3%A9-f-h-paris-at-ey-4429479083) — EY — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **89** · [SDR / Business Developer BtoB H/F](https://www.welcometothejungle.com/fr/companies/epsa-france/jobs/sdr-business-developer-btob-h-f_lyon_EPSA_aoXPV2o) — EPSA — Lyon, France — date de début ? — WTTJ
-- **88** · [Manager AI Transformation](https://fr.linkedin.com/jobs/view/manager-ai-transformation-at-sia-4503097941) — Sia — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **87** · [EMPLOYÉ DE TRANSFORMATION EN CUISINE H/F](https://www.welcometothejungle.com/fr/companies/groupement-les-mousquetaires/jobs/employe-de-transformation-en-cuisine-h-f_fos-sur-mer_GM_PZ88JjP) — Groupement Mousquetaires — Fos-Sur-Mer, France — date de début ? — WTTJ
-- **83** · [AI TRANSFORMATION MANAGER (F/H)](https://fr.linkedin.com/jobs/view/ai-transformation-manager-f-h-at-nexpublica-4501489213) — Nexpublica — Clichy, Île-de-France, France — date de début ? — LinkedIn
-- **79** · [Chief of Staff - Payment & Trust F/M](https://www.welcometothejungle.com/fr/companies/betclic/jobs/chief-of-staff-payment-trust-f-m_bordeaux) — Betclic Group — Bordeaux, France — date de début ? — WTTJ
+- **77** · [Traineeprogramm im Bereich Go-to-Market-Capabilities (GTMC) - Business Operations](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Berlin/Traineeprogramm-im-Bereich-Go-to-Market-Capabilities--GTMC----Business-Operations_R2882990) — Sanofi — Berlin — date de début ? — Workday
 
+**Autres contrats** (7)
 
-**⏰ Dates limites de graduate programs qui approchent :**
+- **97** · [Chef de projet – Intelligence artificielle, innovation pédagogique et pilotage H/F](https://www.welcometothejungle.com/fr/companies/sciences-po/jobs/chef-de-projet-intelligence-artificielle-innovation-pedagogique-et-pilotage-h-f_paris) — Sciences Po — Paris, France — date de début ? — WTTJ
+- **88** · [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8486347) — Stripe — Dublin — date de début ? — Greenhouse
+- **87** · [CHIEF OF STAFF (F/H)](https://www.welcometothejungle.com/fr/companies/sncf-connect-tech/jobs/chief-of-staff-f-h_saint-denis) — SNCF Connect & Tech — Saint-Denis, France — date de début ? — WTTJ
+- **87** · [Coach en transformation F/H](https://www.welcometothejungle.com/fr/companies/groupe-covea/jobs/coach-en-transformation-f-h_le-mans) — Groupe Covéa (MAAF, MMA, GMF) — Le Mans, France — date de début ? — WTTJ
+- **85** · [Responsable Comptable & Transformation H/F](https://www.welcometothejungle.com/fr/companies/bnp-paribas-real-estate/jobs/responsable-comptable-transformation-h-f_boulogne-billancourt) — BNP Paribas Real Estate — Boulogne-Billancourt, France — date de début ? — WTTJ
+- **79** · [Consultant(e) Junior Design Strategist F/H - Paris](https://www.welcometothejungle.com/fr/companies/ey/jobs/consultant-junior-design-strategist-f-h-paris_paris) — EY — Paris, France — date de début ? — WTTJ
+- **66** · [Territory Account Executive, Digital Natives](https://boards.greenhouse.io/cloudflare/jobs/8499831?gh_jid=8499831) — Cloudflare — Hybrid — date de début ? — Greenhouse
 
-- J-14 (vers le 31/12/2026) : [Heineken Pays-Bas — Global Graduate Program (Commerce, Finance, Supply Chain)](https://theheinekencompany-rmk.jobs.hr.cloud.sap/TheNetherlands/go/Traineeships-The-Netherlands/9195101/)
-
-**⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
-
-- Workday (large groups) — 0 offre
 
 Liste complète et filtres : ton dashboard (lien GitHub Pages dans le README).
