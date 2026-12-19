@@ -13,6 +13,17 @@
 #           Offre, Refusé, Pas pour moi, Expirée.
 # dossier = dossier CV/lettre dans les fichiers du projet (/mnt/project-files/).
 
+- id: edenred-edenstep-graduate-vie
+  ajoutee: '2026-12-19'
+  source: Veille 19/12
+  entreprise: Edenred
+  poste: EDENSTEP Graduate Program (VIE)
+  lieu: Issy-les-Moulineaux puis 2 pays
+  lien: https://www.welcometothejungle.com/fr/companies/edenred-holding/jobs/edenstep-edenred-s-graduate-program-v-i-e-contract_issy-les-moulineaux
+  pourquoi: Graduate program de 24 mois dans un grand groupe, 2 rotations de 12 mois (stratégie, gestion de projet possibles), mentor.
+  a_verifier: Date de démarrage de la promotion ; choix des rotations non garanti.
+  statut: Dossier prêt
+  dossier: candidatures/2026-12-19/01_Edenred_Edenstep_Graduate/
 - id: suez-conseil-interne-transformation
   ajoutee: '2026-12-16'
   source: Veille 16/12
