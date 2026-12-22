@@ -1,24 +1,26 @@
-**10 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**8 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**Stage** (6)
+**VIE** (1)
 
-- **94** · [Chargé de mission Stratégie & Développement H/F - STAGE](https://www.welcometothejungle.com/fr/companies/evoriel/jobs/charge-de-mission-strategie-developpement-h-f-stage_paris) — Evoriel — Paris, France — date de début ? — WTTJ
-- **90** · [Enterprise Strategy Consultant Intern (May 2027 - 4 Months Term)](https://ca.linkedin.com/jobs/view/enterprise-strategy-consultant-intern-may-2027-4-months-term-at-ibm-4502554544) — IBM — Montreal, Quebec, Canada — début 2027-05 — LinkedIn
-- **82** · [Stage Business Developer (H/F)](https://www.welcometothejungle.com/fr/companies/edbuild-ai/jobs/stage-business-developer-h-f_paris) — EdBuild AI — Paris, France — date de début ? — WTTJ
-- **81** · [STAGE - Chief of Staff / Stagiaire Bras Droit CEO](https://fr.linkedin.com/jobs/view/stage-chief-of-staff-stagiaire-bras-droit-ceo-at-savana-4504079665) — SAVANA — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **76** · [Stagiaire stratégie - Leaders de demain (Été 2027)](https://ca.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-leaders-de-demain-%C3%A9t%C3%A9-2027-at-pharmascience-4504076281) — Pharmascience — Montreal, Quebec, Canada — date de début ? — LinkedIn
-- **74** · [Data & business analyst F/H - STAGE](https://www.welcometothejungle.com/fr/companies/groupe-covea/jobs/data-business-analyst-f-h-stage_paris) — Groupe Covéa (MAAF, MMA, GMF) — Paris, France — date de début ? — WTTJ
+- **73** · [ACHETEUR STRATÉGIQUE (H/F)](https://mon-vie-via.businessfrance.fr/offres/249964) — ACTORAN IDF — Montreal -Qc, Canada — début 2027-08 — VIE
 
-**Autres contrats** (4)
+**Stage** (7)
 
-- **84** · [Strategic Partnerships Manager](https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252) — Cloudflare — Hybrid — date de début ? — Greenhouse
-- **79** · [Chief of Staff](https://fr.linkedin.com/jobs/view/chief-of-staff-at-vhr-global-technical-recruitment-4502650696) — VHR Global Technical Recruitment — Paris, Île-de-France, France — date de début ? — LinkedIn
-- **75** · [Consultant Expérimenté AMOA Transformation & Technologie IA/Data F/H](https://www.welcometothejungle.com/fr/companies/deloitte/jobs/consultant-experimente-amoa-transformation-technologie-ia-data-f-h_bordeaux) — Deloitte — Bordeaux, France — date de début ? — WTTJ
-- **62** · [Chef de Cabinet (Direction de la Recherche Clinque et de l'Innovation) F/H](https://fr.linkedin.com/jobs/view/chef-de-cabinet-direction-de-la-recherche-clinque-et-de-l-innovation-f-h-at-greater-paris-university-hospitals-ap-hp-4503478452) — Greater Paris University Hospitals - AP-HP — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **77** · [Stage de fin d'études - Business Developer / SDR (conseil) - Lille](https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-business-developer-sdr-conseil-lille-at-bloomco-4504047956) — Bloomco — Lille, Hauts-de-France, France — date de début ? — LinkedIn
+- **75** · [Stage de fin d'études, Business Developer (H/F)](https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-business-developer-h-f-at-euris-4501894898) — Euris — Boulogne-Billancourt, Île-de-France, France — date de début ? — LinkedIn
+- **75** · [Business Development Intern](https://fr.linkedin.com/jobs/view/business-development-intern-at-beamy-4504839046) — Beamy — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **75** · [Business Development Representative (BDR) - Stage](https://fr.linkedin.com/jobs/view/business-development-representative-bdr-stage-at-jint-ex-mozzaik365-4504086498) — Jint (ex-Mozzaik365) — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **71** · [Stage de fin d'études Business Developer B2B H/F](https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-business-developer-b2b-h-f-at-trimoji-4505184453) — Trimoji — Lyon, Auvergne-Rhône-Alpes, France — date de début ? — LinkedIn
+- **71** · [Stage Développement commercial H/F](https://fr.linkedin.com/jobs/view/stage-d%C3%A9veloppement-commercial-h-f-at-aixial-group-4502896465) — AIXIAL GROUP — Boulogne-Billancourt, Île-de-France, France — date de début ? — LinkedIn
+- **64** · [STAGE CHARGE D'AFFAIRES DEVELOPPEMENT H/F](https://fr.linkedin.com/jobs/view/stage-charge-d-affaires-developpement-h-f-at-axione-4504812795) — Axione — Marly, Grand Est, France — date de début ? — LinkedIn
 
 
 **⏰ Dates limites de graduate programs qui approchent :**
 
 - J-14 (le 05/01/2027) : [Novo Nordisk — Graduate Programmes (Commercial Business, Technology & Business, Procurement & Supply Chain, Global Finance)](https://www.novonordisk.com/careers/early-career-programmes/graduate.html)
+
+**⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
+
+- Workday (large groups) — 0 offre
 
 Liste complète et filtres : ton dashboard (lien GitHub Pages dans le README).
