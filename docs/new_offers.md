@@ -1,30 +1,24 @@
-**13 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
+**10 nouvelle(s) offre(s) correspondent à ton profil aujourd'hui** (meilleur score d'abord).
 
-**VIE** (8)
+**Stage** (6)
 
-- **100** · [AI & Business Transformation Analyst (H/F)](https://mon-vie-via.businessfrance.fr/offres/249889) — COMPAGNIE DE SAINT-GOBAIN — Zulte, Belgique — début 2027-04 — VIE
-- **100** · [VIE-2027 USA - Strategic Procurement & Artificial Intelligence (H/F)](https://mon-vie-via.businessfrance.fr/offres/249882) — AIRBUS — Herndon      -Va-, Etats-Unis — début 2027-05 — VIE
-- **97** · [Strategic and Financial Planning VIE (H/F)](https://mon-vie-via.businessfrance.fr/offres/249874) — VINCI AIRPORTS — Saint Domingue, Republique Dominicaine — début 2027-04 — VIE
-- **95** · [Chef de Projet Recyclage & Économie Circulaire (H/F)](https://mon-vie-via.businessfrance.fr/offres/249885) — COMPAGNIE DE SAINT-GOBAIN — Rijen, Pays-Bas — début 2027-04 — VIE
-- **87** · [Chargé(e) de développement commercial (H/F)](https://mon-vie-via.businessfrance.fr/offres/249841) — EFE INTERNATIONAL — Libreville, Gabon — début 2027-04 — VIE
-- **86** · [Commercial Excellence & Business Analyst (H/F)](https://mon-vie-via.businessfrance.fr/offres/249886) — COMPAGNIE DE SAINT-GOBAIN — Rijen, Pays-Bas — début 2027-04 — VIE
-- **84** · [VIE 2027 - China - Services sales operations - M/F (H/F)](https://mon-vie-via.businessfrance.fr/offres/249949) — AIRBUS — Pekin, Chine — début 2027-07 — VIE
-- **83** · [Chargé d'Affaires Publiques Européennes (H/F)](https://mon-vie-via.businessfrance.fr/offres/249890) — COMPAGNIE DE SAINT-GOBAIN — Wavre, Belgique — début 2027-04 — VIE
+- **94** · [Chargé de mission Stratégie & Développement H/F - STAGE](https://www.welcometothejungle.com/fr/companies/evoriel/jobs/charge-de-mission-strategie-developpement-h-f-stage_paris) — Evoriel — Paris, France — date de début ? — WTTJ
+- **90** · [Enterprise Strategy Consultant Intern (May 2027 - 4 Months Term)](https://ca.linkedin.com/jobs/view/enterprise-strategy-consultant-intern-may-2027-4-months-term-at-ibm-4502554544) — IBM — Montreal, Quebec, Canada — début 2027-05 — LinkedIn
+- **82** · [Stage Business Developer (H/F)](https://www.welcometothejungle.com/fr/companies/edbuild-ai/jobs/stage-business-developer-h-f_paris) — EdBuild AI — Paris, France — date de début ? — WTTJ
+- **81** · [STAGE - Chief of Staff / Stagiaire Bras Droit CEO](https://fr.linkedin.com/jobs/view/stage-chief-of-staff-stagiaire-bras-droit-ceo-at-savana-4504079665) — SAVANA — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **76** · [Stagiaire stratégie - Leaders de demain (Été 2027)](https://ca.linkedin.com/jobs/view/stagiaire-strat%C3%A9gie-leaders-de-demain-%C3%A9t%C3%A9-2027-at-pharmascience-4504076281) — Pharmascience — Montreal, Quebec, Canada — date de début ? — LinkedIn
+- **74** · [Data & business analyst F/H - STAGE](https://www.welcometothejungle.com/fr/companies/groupe-covea/jobs/data-business-analyst-f-h-stage_paris) — Groupe Covéa (MAAF, MMA, GMF) — Paris, France — date de début ? — WTTJ
 
-**Stage** (2)
+**Autres contrats** (4)
 
-- **82** · [Stagiaire consultant en stratégie d'entreprise CA (mai 2027 - Durée de 4 mois)](https://ca.linkedin.com/jobs/view/stagiaire-consultant-en-strat%C3%A9gie-d-entreprise-ca-mai-2027-dur%C3%A9e-de-4-mois-at-ibm-4502551353) — IBM — Montreal, Quebec, Canada — début 2027-05 — LinkedIn
-- **81** · [Praktikant (m/w/d) Praxissemester - Corporate Strategy M&A](https://de.linkedin.com/jobs/view/praktikant-m-w-d-praxissemester-corporate-strategy-m-a-at-dachser-4499329932) — DACHSER — Kempten, Bavaria, Germany — date de début ? — LinkedIn
-
-**Autres contrats** (3)
-
-- **99** · [AI Transformation & Process Excellence Consultant](https://www.welcometothejungle.com/fr/companies/accenture-digital-1/jobs/ai-transformation-process-excellence-consultant_paris) — Accenture France — Paris, France — date de début ? — WTTJ
-- **89** · [AI Transformation & Platform Manager](https://www.welcometothejungle.com/fr/companies/europ-assistance-holding/jobs/ai-transformation-platform-manager_saint-denis) — Redion Holding — Saint-Denis, France — date de début ? — WTTJ
-- **83** · [AI Transformation Specialist](https://se.linkedin.com/jobs/view/ai-transformation-specialist-at-westermo-network-technologies-4503309028) — Westermo Network Technologies — Västerås, Västmanland County, Sweden — date de début ? — LinkedIn
+- **84** · [Strategic Partnerships Manager](https://boards.greenhouse.io/cloudflare/jobs/8495252?gh_jid=8495252) — Cloudflare — Hybrid — date de début ? — Greenhouse
+- **79** · [Chief of Staff](https://fr.linkedin.com/jobs/view/chief-of-staff-at-vhr-global-technical-recruitment-4502650696) — VHR Global Technical Recruitment — Paris, Île-de-France, France — date de début ? — LinkedIn
+- **75** · [Consultant Expérimenté AMOA Transformation & Technologie IA/Data F/H](https://www.welcometothejungle.com/fr/companies/deloitte/jobs/consultant-experimente-amoa-transformation-technologie-ia-data-f-h_bordeaux) — Deloitte — Bordeaux, France — date de début ? — WTTJ
+- **62** · [Chef de Cabinet (Direction de la Recherche Clinque et de l'Innovation) F/H](https://fr.linkedin.com/jobs/view/chef-de-cabinet-direction-de-la-recherche-clinque-et-de-l-innovation-f-h-at-greater-paris-university-hospitals-ap-hp-4503478452) — Greater Paris University Hospitals - AP-HP — Paris, Île-de-France, France — date de début ? — LinkedIn
 
 
-**⚠️ Sources sans résultat aujourd'hui** (des offres ont pu être manquées) :
+**⏰ Dates limites de graduate programs qui approchent :**
 
-- Workday (large groups) — 0 offre
+- J-14 (le 05/01/2027) : [Novo Nordisk — Graduate Programmes (Commercial Business, Technology & Business, Procurement & Supply Chain, Global Finance)](https://www.novonordisk.com/careers/early-career-programmes/graduate.html)
 
 Liste complète et filtres : ton dashboard (lien GitHub Pages dans le README).

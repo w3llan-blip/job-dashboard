@@ -1,5 +1,37 @@
 [
 {
+"id": "airbus-vie-usa-procurement-ai",
+"a": "2026-12-22",
+"src": "Veille 22/12",
+"c": "Airbus Americas",
+"t": "VIE Strategic Procurement & Artificial Intelligence",
+"l": "Herndon (Virginie, USA)",
+"u": "https://mon-vie-via.businessfrance.fr/offres/249882",
+"why": "Point focal GenAI/Gemini des Achats Stratégiques + analyses marché et fournisseurs pour la direction, 18 mois aux USA.",
+"chk": "Un peu de programmation (AppScript, Python) ; aéronautique en plus ; fin de l'offre non lue.",
+"st0": "Dossier prêt",
+"dos": "candidatures/2026-12-22/01_Airbus_VIE_USA_Procurement_AI/",
+"dl": "",
+"deb": "2027-05",
+"did": "vie:249882"
+},
+{
+"id": "saint-gobain-vie-ai-transformation",
+"a": "2026-12-22",
+"src": "Veille 22/12",
+"c": "Saint-Gobain",
+"t": "V.I.E. AI & Business Transformation Analyst",
+"l": "Zulte (Belgique), périmètre EMEA",
+"u": "https://mon-vie-via.businessfrance.fr/offres/249889",
+"why": "Déployer des agents IA (Copilot, Power Automate) et les faire adopter par les métiers, comme chez Amazon.",
+"chk": "Profil idéal ingénieur/data ; petit site en Flandre ; fin de l'offre non lue.",
+"st0": "Dossier prêt",
+"dos": "candidatures/2026-12-22/02_Saint-Gobain_VIE_AI_Transformation/",
+"dl": "",
+"deb": "2027-04",
+"did": "vie:249889"
+},
+{
 "id": "edenred-edenstep-graduate-vie",
 "a": "2026-12-19",
 "src": "Veille 19/12",
