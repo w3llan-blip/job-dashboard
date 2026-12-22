@@ -13,6 +13,30 @@
 #           Offre, Refusé, Pas pour moi, Expirée.
 # dossier = dossier CV/lettre dans les fichiers du projet (/mnt/project-files/).
 
+- id: airbus-vie-usa-procurement-ai
+  ajoutee: '2026-12-22'
+  source: Veille 22/12
+  entreprise: Airbus Americas
+  poste: VIE Strategic Procurement & Artificial Intelligence
+  lieu: Herndon (Virginie, USA)
+  lien: https://mon-vie-via.businessfrance.fr/offres/249882
+  pourquoi: Point focal GenAI/Gemini des Achats Stratégiques + analyses marché et fournisseurs pour la direction, 18 mois aux USA.
+  a_verifier: Un peu de programmation (AppScript, Python) ; aéronautique en plus ; fin de l'offre non lue.
+  debut: 2027-05
+  statut: Dossier prêt
+  dossier: candidatures/2026-12-22/01_Airbus_VIE_USA_Procurement_AI/
+- id: saint-gobain-vie-ai-transformation
+  ajoutee: '2026-12-22'
+  source: Veille 22/12
+  entreprise: Saint-Gobain
+  poste: V.I.E. AI & Business Transformation Analyst
+  lieu: Zulte (Belgique), périmètre EMEA
+  lien: https://mon-vie-via.businessfrance.fr/offres/249889
+  pourquoi: Déployer des agents IA (Copilot, Power Automate) et les faire adopter par les métiers, comme chez Amazon.
+  a_verifier: Profil idéal ingénieur/data ; petit site en Flandre ; fin de l'offre non lue.
+  debut: 2027-04
+  statut: Dossier prêt
+  dossier: candidatures/2026-12-22/02_Saint-Gobain_VIE_AI_Transformation/
 - id: edenred-edenstep-graduate-vie
   ajoutee: '2026-12-19'
   source: Veille 19/12
